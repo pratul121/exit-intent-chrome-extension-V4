@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Exit Survey Dashboard</title>
+  <style>
+    body { font-family: Arial; padding: 20px; width: 400px; }
+    input, select, button { padding: 6px; margin: 5px 0; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 5px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<h3>Allowed Domains</h3>
+<input id="domainInput" placeholder="example.com">
+<button id="addDomainBtn">Add Domain</button>
+<ul id="domainList"></ul>
+
+<h3>Create Form</h3>
+<input id="formTitle" placeholder="Form Title">
+<button id="createFormBtn">Create Form</button>
+<p id="formStatus"></p>
+
+<h3>Add Question</h3>
+<input id="questionText" placeholder="Question">
+<select id="questionType">
+  <option value="radio">Radio</option>
+  <option value="checkbox">Checkbox</option>
+  <option value="dropdown">Dropdown</option>
+</select>
+<input id="questionOptions" placeholder="Option1,Option2">
+<button id="addQuestionBtn">Add Question</button>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
